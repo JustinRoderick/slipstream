@@ -40,8 +40,10 @@
     "typescript": "^5"
   },
   "overrides": {
+    "fflate": "^0.8.4",
     "minimatch": "^11.0.10",
-    "tinypool": "~2.1.2"
+    "tinypool": "~2.1.2",
+    "undici": "^7.30.4"
   },
   "ignoreScripts": [
     "sharp",
